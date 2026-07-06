@@ -1,0 +1,28 @@
+/Utilities/
+/training/
+
+# Virtual environment
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Hugging Face cache
+.cache/
+
+# PyCharm
+.idea/
+
+# PyInstaller
+*.spec
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+/template.xlsm

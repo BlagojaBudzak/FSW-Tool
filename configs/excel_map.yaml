@@ -1,0 +1,214 @@
+# FSW Excel Cell Mapping — Detail Sheet
+# Generated automatically from template analysis
+# Weld IDs match image filenames (without extension)
+# Values written in mm (template unit)
+
+"1.1":
+  top_penetration_um:   "Detail!J6"
+  bot_penetration_um:   "Detail!K6"
+  top_misalignment_um:  "Detail!J7"
+  bot_misalignment_um:  "Detail!K7"
+  image:                "Detail!D4"
+
+"1.2":
+  top_penetration_um:   "Detail!T6"
+  bot_penetration_um:   "Detail!U6"
+  top_misalignment_um:  "Detail!T7"
+  bot_misalignment_um:  "Detail!U7"
+  image:                "Detail!N4"
+
+"1.3":
+  top_penetration_um:   "Detail!AD6"
+  bot_penetration_um:   "Detail!AE6"
+  top_misalignment_um:  "Detail!AD7"
+  bot_misalignment_um:  "Detail!AE7"
+  image:                "Detail!X4"
+
+"2.1":
+  top_penetration_um:   "Detail!J16"
+  bot_penetration_um:   "Detail!K16"
+  top_misalignment_um:  "Detail!J17"
+  bot_misalignment_um:  "Detail!K17"
+  image:                "Detail!D14"
+
+"2.2":
+  top_penetration_um:   "Detail!T16"
+  bot_penetration_um:   "Detail!U16"
+  top_misalignment_um:  "Detail!T17"
+  bot_misalignment_um:  "Detail!U17"
+  image:                "Detail!N14"
+
+"2.3":
+  top_penetration_um:   "Detail!AD16"
+  bot_penetration_um:   "Detail!AE16"
+  top_misalignment_um:  "Detail!AD17"
+  bot_misalignment_um:  "Detail!AE17"
+  image:                "Detail!X14"
+
+"3.1":
+  top_penetration_um:   "Detail!J26"
+  bot_penetration_um:   "Detail!K26"
+  top_misalignment_um:  "Detail!J27"
+  bot_misalignment_um:  "Detail!K27"
+  image:                "Detail!D24"
+
+"3.2":
+  top_penetration_um:   "Detail!T26"
+  bot_penetration_um:   "Detail!U26"
+  top_misalignment_um:  "Detail!T27"
+  bot_misalignment_um:  "Detail!U27"
+  image:                "Detail!N24"
+
+"3.3":
+  top_penetration_um:   "Detail!AD26"
+  bot_penetration_um:   "Detail!AE26"
+  top_misalignment_um:  "Detail!AD27"
+  bot_misalignment_um:  "Detail!AE27"
+  image:                "Detail!X24"
+
+"4.1":
+  top_penetration_um:   "Detail!J36"
+  bot_penetration_um:   "Detail!K36"
+  top_misalignment_um:  "Detail!J37"
+  bot_misalignment_um:  "Detail!K37"
+  image:                "Detail!D34"
+
+"4.2":
+  top_penetration_um:   "Detail!T36"
+  bot_penetration_um:   "Detail!U36"
+  top_misalignment_um:  "Detail!T37"
+  bot_misalignment_um:  "Detail!U37"
+  image:                "Detail!N34"
+
+"4.3":
+  top_penetration_um:   "Detail!AD36"
+  bot_penetration_um:   "Detail!AE36"
+  top_misalignment_um:  "Detail!AD37"
+  bot_misalignment_um:  "Detail!AE37"
+  image:                "Detail!X34"
+
+"5.1":
+  top_penetration_um:   "Detail!J46"
+  bot_penetration_um:   "Detail!K46"
+  top_misalignment_um:  "Detail!J47"
+  bot_misalignment_um:  "Detail!K47"
+  image:                "Detail!D44"
+
+"5.2":
+  top_penetration_um:   "Detail!T46"
+  bot_penetration_um:   "Detail!U46"
+  top_misalignment_um:  "Detail!T47"
+  bot_misalignment_um:  "Detail!U47"
+  image:                "Detail!N44"
+
+"5.3":
+  top_penetration_um:   "Detail!AD46"
+  bot_penetration_um:   "Detail!AE46"
+  top_misalignment_um:  "Detail!AD47"
+  bot_misalignment_um:  "Detail!AE47"
+  image:                "Detail!X44"
+
+"6.1":
+  top_penetration_um:   "Detail!J56"
+  bot_penetration_um:   "Detail!K56"
+  top_misalignment_um:  "Detail!J57"
+  bot_misalignment_um:  "Detail!K57"
+  image:                "Detail!D54"
+
+"6.2":
+  top_penetration_um:   "Detail!T56"
+  bot_penetration_um:   "Detail!U56"
+  top_misalignment_um:  "Detail!T57"
+  bot_misalignment_um:  "Detail!U57"
+  image:                "Detail!N54"
+
+"6.3":
+  top_penetration_um:   "Detail!AD56"
+  bot_penetration_um:   "Detail!AE56"
+  top_misalignment_um:  "Detail!AD57"
+  bot_misalignment_um:  "Detail!AE57"
+  image:                "Detail!X54"
+
+"7.1":
+  top_penetration_um:   "Detail!J66"
+  bot_penetration_um:   "Detail!K66"
+  top_misalignment_um:  "Detail!J67"
+  bot_misalignment_um:  "Detail!K67"
+  image:                "Detail!D64"
+
+"7.2":
+  top_penetration_um:   "Detail!T66"
+  bot_penetration_um:   "Detail!U66"
+  top_misalignment_um:  "Detail!T67"
+  bot_misalignment_um:  "Detail!U67"
+  image:                "Detail!N64"
+
+"7.3":
+  top_penetration_um:   "Detail!AD66"
+  bot_penetration_um:   "Detail!AE66"
+  top_misalignment_um:  "Detail!AD67"
+  bot_misalignment_um:  "Detail!AE67"
+  image:                "Detail!X64"
+
+"8.1":
+  top_penetration_um:   "Detail!J76"
+  bot_penetration_um:   "Detail!K76"
+  top_misalignment_um:  "Detail!J77"
+  bot_misalignment_um:  "Detail!K77"
+  image:                "Detail!D74"
+
+"8.2":
+  top_penetration_um:   "Detail!T76"
+  bot_penetration_um:   "Detail!U76"
+  top_misalignment_um:  "Detail!T77"
+  bot_misalignment_um:  "Detail!U77"
+  image:                "Detail!N74"
+
+"8.3":
+  top_penetration_um:   "Detail!AD76"
+  bot_penetration_um:   "Detail!AE76"
+  top_misalignment_um:  "Detail!AD77"
+  bot_misalignment_um:  "Detail!AE77"
+  image:                "Detail!X74"
+
+"9.1":
+  top_penetration_um:   "Detail!J86"
+  bot_penetration_um:   "Detail!K86"
+  top_misalignment_um:  "Detail!J87"
+  bot_misalignment_um:  "Detail!K87"
+  image:                "Detail!D84"
+
+"9.2":
+  top_penetration_um:   "Detail!T86"
+  bot_penetration_um:   "Detail!U86"
+  top_misalignment_um:  "Detail!T87"
+  bot_misalignment_um:  "Detail!U87"
+  image:                "Detail!N84"
+
+"9.3":
+  top_penetration_um:   "Detail!AD86"
+  bot_penetration_um:   "Detail!AE86"
+  top_misalignment_um:  "Detail!AD87"
+  bot_misalignment_um:  "Detail!AE87"
+  image:                "Detail!X84"
+
+"10.1":
+  top_penetration_um:   "Detail!J96"
+  bot_penetration_um:   "Detail!K96"
+  top_misalignment_um:  "Detail!J97"
+  bot_misalignment_um:  "Detail!K97"
+  image:                "Detail!D94"
+
+"10.2":
+  top_penetration_um:   "Detail!T96"
+  bot_penetration_um:   "Detail!U96"
+  top_misalignment_um:  "Detail!T97"
+  bot_misalignment_um:  "Detail!U97"
+  image:                "Detail!N94"
+
+"10.3":
+  top_penetration_um:   "Detail!AD96"
+  bot_penetration_um:   "Detail!AE96"
+  top_misalignment_um:  "Detail!AD97"
+  bot_misalignment_um:  "Detail!AE97"
+  image:                "Detail!X94"
